@@ -1,2 +1,2 @@
 * [Documentation](wiki/documentation)
-* [To Do List](wiki/todo)
+* [To Do List](wiki/to-do-list)
