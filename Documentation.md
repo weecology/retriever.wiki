@@ -1,0 +1,7 @@
+# Testing
+Follow these tests to run a complete set of test imports for any branch
+1. Clone the branch you want to test
+2. Run {python setup.py install}
+3. Run {python tests.py}
+4. At the prompt enter the login or filename information for each database engine you want to test (Ctrl+C will skip any engines you don't want to test)
+5. When the tests have finished running a table of errors will be returned
