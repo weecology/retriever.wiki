@@ -1,5 +1,6 @@
 # Testing
-Follow these tests to run a complete set of test imports for any branch
+Follow these instructions to run a complete set of test imports for any branch
+
 1. Clone the branch you want to test
 2. Run {python setup.py install}
 3. Run {python tests.py}
