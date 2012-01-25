@@ -1,4 +1,4 @@
-# Testing
+## Testing
 Follow these instructions to run a complete set of test imports for any branch
 
 1. Clone the branch you want to test
