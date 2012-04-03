@@ -1,3 +1,7 @@
+## Script errors
+Changes in the location and format of datasets by the data providers can prevent the Retriever from properly processing the data. If you encounter an error in a script, please report it by [opening an issue](https://github.com/weecology/retriever/issues/new).
+
+
 ## Testing
 Follow these instructions to run a complete set of test imports for any branch
 
