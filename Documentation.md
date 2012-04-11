@@ -1,8 +1,13 @@
-## Script errors
+##Script errors
 Changes in the location and format of datasets by the data providers can prevent the Retriever from properly processing the data. If you encounter an error in a script, please report it by [opening an issue](https://github.com/weecology/retriever/issues/new).
 
+##Required Modules
+If you are installing from source you will need a Python 2.x installation with the following modules: setuptools, py2exe, and xlrd.
 
-## Testing
+To quickly get the required modules installed in Ubuntu use:
+`apt-get install python-setuptools python-py2exe python-xlrd`
+
+##Testing
 Follow these instructions to run a complete set of test imports for any branch
 
 1. Clone the branch you want to test
