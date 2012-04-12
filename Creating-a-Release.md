@@ -1,0 +1,28 @@
+##Start
+1. Create a new branch
+2. Switch to the new branch
+3. Update version number in __init__.py
+
+##Linux
+1. Switch to new branch and checkout
+2. Run `build.sh`
+3. Run `make_docs.sh`
+4. Commit changes to branch
+
+##Windows
+1. Switch to new branch and checkout
+2. Run `setup.py`
+3. Run `make-windows-executables.bat`
+4. Add \Windows directory, commit, push
+5. Checkout Master
+6. Run version.py, then edit version.txt to change the version number to that of the current release
+7. Commit and push changes
+
+##Mac
+1. Switch to new branch and checkout
+2. Run `setup.py`
+3. Run `build_mac
+4. Add /mac directory, commit, push
+
+##Cleanup
+1. Remove old Mac Apps and Windows executables from the repository (to save space)
