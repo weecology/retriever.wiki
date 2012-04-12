@@ -1,7 +1,7 @@
 ##Start
 1. Create a new branch
 2. Switch to the new branch
-3. Update version number in __init__.py
+3. Update version number in `__init__.py`
 
 ##Linux
 1. Switch to new branch and checkout
