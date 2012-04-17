@@ -12,7 +12,6 @@
 
 ##Windows
 1. Switch to new branch and checkout
-2. Run `setup.py`
 3. Run `make-windows-executables.bat`
 4. Add \Windows directory, commit, push
 5. Checkout Master
