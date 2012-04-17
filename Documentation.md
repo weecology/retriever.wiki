@@ -2,10 +2,10 @@
 Changes in the location and format of datasets by the data providers can prevent the Retriever from properly processing the data. If you encounter an error in a script, please report it by [opening an issue](https://github.com/weecology/retriever/issues/new).
 
 ##Required Modules
-If you are installing from source you will need a Python 2.x installation with the following modules: mysqldb, py2exe, setuptools, and xlrd.
+If you are installing from source you will need a Python 2.x installation with the following modules: mysqldb, py2exe, setuptools, stdeb, and xlrd.
 
 To quickly get the required modules installed in Ubuntu use:
-`apt-get install python-mysqldb python-py2exe python-setuptools python-xlrd`
+`apt-get install python-mysqldb python-py2exe python-setuptools python-stdeb python-xlrd`
 
 ##Testing
 Follow these instructions to run a complete set of test imports for any branch
