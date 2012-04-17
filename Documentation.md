@@ -5,7 +5,7 @@ Changes in the location and format of datasets by the data providers can prevent
 If you are installing from source you will need a Python 2.x installation with the following modules: mysqldb, setuptools, and xlrd.
 
 To quickly get the required modules installed in Ubuntu use:
-`apt-get install python-mysqldb python-py2exe python-setuptools python-stdeb python-xlrd`
+`apt-get install python-mysqldb python-setuptools python-xlrd`
 
 ##Development Modules
 The following modules are required for rolling releases: py2exe, and stdeb.
