@@ -6,22 +6,22 @@
 
 ##Linux
 1. Switch to new branch and checkout
-2. Run `build.sh`
-3. Run `make_docs.sh`
+2. Run `bash build.sh`
+3. Run `bash make_docs.sh`
 4. Commit changes to branch
 
 ##Windows
 1. Switch to new branch and checkout
 3. Run `make-windows-executables.bat`
-4. Add \Windows directory, commit, push
+4. Add \windows directory, commit, push
 5. Checkout Master
-6. Run version.py, then edit version.txt to change the version number to that of the current release
+6. Run `python version.py`, then edit version.txt to change the version number to that of the current release
 7. Commit and push changes
 
 ##Mac
 1. Switch to new branch and checkout
-2. Run `setup.py`
-3. Run `build_mac
+2. Run `sudo python setup.py install`
+3. Run `build_mac`
 4. Add /mac directory, commit, push
 
 ##Cleanup
