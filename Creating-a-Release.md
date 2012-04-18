@@ -21,7 +21,7 @@
 ##Mac
 1. Switch to new branch and checkout
 2. Run `sudo python setup.py install`
-3. Run `build_mac`
+3. Run `bash build_mac`
 4. Add /mac directory, commit, push
 
 ##Cleanup
