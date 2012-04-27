@@ -8,9 +8,9 @@ If you are installing from source you will need a Python 2.x installation with t
 * xlrd
 
 You will also need the following modules to use specific databases:
-* mysqldb (if you want to use MySQL)
-* psycopg2 (if you want to use MySQL)
-* pyodbc (if you want to use MS Access).
+* mysqldb (MySQL)
+* psycopg2 (PostgreSQL)
+* pyodbc (MS Access).
 
 To quickly get the required modules installed in Ubuntu use:
 `apt-get install python-mysqldb python-psycopg2 python-pyodbc python-setuptools python-xlrd`
