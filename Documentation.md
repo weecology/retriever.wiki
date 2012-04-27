@@ -2,7 +2,7 @@
 Changes in the location and format of datasets by the data providers can prevent the Retriever from properly processing the data. If you encounter an error in a script, please report it by [opening an issue](https://github.com/weecology/retriever/issues/new).
 
 ##Required Modules
-If you are installing from source you will need a Python 2.x installation with the following modules: setuptools and xlrd.
+If you are installing from source you will need a Python 2.x installation with the following modules: setuptools, wxPython xlrd.
 
 You will also need the following modules to use specific databases: mysqldb (if you want to use MySQL), psycopg2 (if you want to use MySQL), and pyodbc (if you want to use MS Access).
 
