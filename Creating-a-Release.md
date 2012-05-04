@@ -1,3 +1,5 @@
+Note: to prevent issues caused by build environment, it might be a good idea to run the full suite of tests on each build machine first.
+
 ##Start
 1. Create a new branch
 2. Switch to the new branch
