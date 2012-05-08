@@ -13,7 +13,8 @@ Note: to prevent issues caused by build environment, it might be a good idea to 
 4. Commit changes to branch
 
 ##Windows
-1. Switch to new branch and checkout
+1. Use Python 2.x >= 2.7.3
+2. Switch to new branch and checkout
 3. Run `make-windows-executables.bat`
 4. Add \windows directory, commit, push
 5. Checkout Master
