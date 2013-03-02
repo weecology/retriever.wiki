@@ -15,7 +15,7 @@ Note: to prevent issues caused by build environment, it might be a good idea to 
 ##Windows
 1. Use Python 2.x >= 2.7.3
 2. Switch to new branch and checkout
-3. Run `make-windows-executables.bat`
+3. Run `build_win`
 4. Add \windows directory, commit, push
 5. Checkout Master
 6. Run `python version.py`, then edit version.txt to change the version number to that of the current release
