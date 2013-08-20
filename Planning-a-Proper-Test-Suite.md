@@ -33,3 +33,6 @@ with an expected output of:
     C,2
     C,2
     C,2
+
+## Plan of attack
+The initial focus should be on ``lib`` and in particularly on ``lib.engine``.
