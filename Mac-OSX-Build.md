@@ -2,7 +2,7 @@ Notes on successfully building the Retriever on OSX.
 
 I just successfully built the Retriever on OSX 10.9 using the following process. The notes are going to be comprehensive for the moment since we've had difficulty with this in the past. I am also keeping the exact order even though it probably doesn't matter.
 
-1. Install Homebrew
+1. Install Homebrew ``ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"``
 2. Install Xcode
 3. Install Python ``brew install python``
 3. Install the Xcode command line tools ``xcode-select --install``
