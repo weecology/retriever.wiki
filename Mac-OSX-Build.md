@@ -4,6 +4,7 @@ I just successfully built the Retriever on OSX 10.9 using the following process.
 
 1. Install Homebrew
 2. Install Xcode
+3. Install Python ``brew install python``
 3. Install the Xcode command line tools ``xcode-select --install``
 4. Install wxPython using Homebrew ``brew install --python wxmac --devel``.
 5. Make brew's Python the default ``echo export PATH='usr/local/bin:$PATH' >> ~/.bash_profile``
