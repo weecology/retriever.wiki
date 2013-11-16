@@ -6,7 +6,7 @@ I just successfully built the Retriever on OSX 10.9 using the following process.
 2. Install Xcode
 3. Install Python ``brew install python``
 3. Install the Xcode command line tools ``xcode-select --install``
-4. Install wxPython using Homebrew ``brew install --python wxmac --devel``.
+4. Install wxPython using Homebrew ``brew install --python wxmac --devel``. **NOTE: This takes a very long time**
 5. Make brew's Python the default ``echo export PATH='usr/local/bin:$PATH' >> ~/.bash_profile``
 6. Install xlrd via pip ``pip install xlrd``. No ``sudo`` is necessary since we're using brew.
 7. Install py2app via pip ``pip install py2app``.
