@@ -13,3 +13,13 @@ I just successfully built the Retriever on OSX 10.9 using the following process.
 8. Clone the Retriever ``git clone git@github.com:weecology/retriever.git``
 9. Switch directories ``cd retriever``
 10. Standard install ``python setup.py install``
+
+If you also want to install the dependencies for MySQL and PostgreSQL this can be done using a combination of homebrew and pip.
+
+1. `brew install mysql`
+2. Follow the instructions from `brew` for starting MySQL
+3. `brew install postgresql`
+4. Follow the instructions from `brew` for starting Postgres
+5. `sudo pip install pymysql MySQL-python psycopg2`
+
+`MySQL-python` should be installed in addition to `pymysql` for building the `.app` file since pymysql is not currently working properly in the `.app`. 
