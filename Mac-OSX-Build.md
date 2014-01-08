@@ -1,6 +1,23 @@
 Notes on successfully building the Retriever on OSX.
 
-I just successfully built the Retriever on OSX 10.9 using the following process. The notes are going to be comprehensive for the moment since we've had difficulty with this in the past. I am also keeping the exact order even though it probably doesn't matter.
+## Python binaries
+
+This build will allow you to successfully build the Mac App for distribution to other systems.
+
+1. If running OS X 10.8+ go to `System Preferences -> Security & Privacy -> General` and select `Allow apps downloaded from Anywhere`. This is necessary because GateKeeper will try to prevent this installation. You can return this setting to its previous state following the installation.
+2. Install the Python 2.7 Installer from the [Python download site](http://www.python.org/download/) (double click the dmg and then double click the installer). Use the Mac OS X 64-bit/32-bit x86-64/i386 Installer for Mac OS X 10.6 and later unless you have a good reason to do otherwise.
+3. Install the wxPython Installer from the [wxPython site](http://wxpython.org/download.php#osx). Use the Cocoa build unless you have a good reason to do otherwise.
+4. Install setuptools (if you haven't already)
+    * Download [ez_setup.py](https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py)
+    * Navigate to the directory where you downloaded it and run `sudo python ez_setup.py`)
+5. Install pip: `easy_install pip`
+6. Use pip to install the xlrd `pip install xlrd`
+7. Use pip to install any desired optional dependencies `pip install PyMySQL MySQL-python psycopg2 py2app`
+    * You will need all of these dependencies if you want to build the Mac App for distribution
+
+## Homebrew
+
+Homebrew works great if you just want to install the Retriever from source on your own machine, but at least based on this recipe it does not support distribution of the Mac App to other versions of OS X (i.e., if you build the App on OS X 10.9 it will only run on 10.9)
 
 1. Install Homebrew ``ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"``
 2. Install Xcode
