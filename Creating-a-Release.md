@@ -12,13 +12,9 @@
 
 ##Windows
 1. **Run the tests**. This helps makes sure that the build environment is properly set up.
-2. Use Python 2.x >= 2.7.3
-3. Checkout master
+2. Checkout master
+3. Update the version number in retriever_installer.iss
 4. Run `build_win`
-5. Add \windows directory, commit, push
-6. Checkout Master
-7. Run `python version.py`, then edit version.txt to change the version number to that of the current release
-8. Commit and push changes
 
 ##Mac
 1. **Run the tests**. This helps makes sure that the build environment is properly set up.
