@@ -21,5 +21,4 @@
 2. Checkout master
 3. Run `bash build_mac`
 
-##Cleanup
-1. Remove old Mac Apps and Windows executables from the repository (to save space)
+##Pypi
