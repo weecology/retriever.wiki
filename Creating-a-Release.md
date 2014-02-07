@@ -18,10 +18,8 @@
 
 ##Mac
 1. **Run the tests**. This helps makes sure that the build environment is properly set up.
-2. Switch to new branch and checkout
-3. Run `sudo python setup.py install`
-4. Run `bash build_mac`
-5. Add /mac directory, commit, push
+2. Checkout master
+3. Run `bash build_mac`
 
 ##Cleanup
 1. Remove old Mac Apps and Windows executables from the repository (to save space)
