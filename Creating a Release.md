@@ -1,0 +1,31 @@
+##Start
+1. **Run the tests**. Seriously, do it now.
+2. In `__init__.py` in master
+    1. Update the version number (if it hasn't already been bumped)
+    2. Change `MASTER = True` to `MASTER = False`
+3. Update the version number in `retriever_installer.iss` (if it hasn't already been bumped)
+4. Commit and push changes
+
+##Linux
+1. **Run the tests** (unless you just ran them on the same machine)
+2. Checkout master
+3. Run `bash build.sh`
+4. Run `bash make_docs.sh` (this does not currently work)
+5. Commit changes
+
+##Windows
+1. **Run the tests**. This helps makes sure that the build environment is properly set up.
+2. Checkout master
+3. Run `build_win`
+
+##Mac
+1. **Run the tests**. This helps makes sure that the build environment is properly set up.
+2. Checkout master
+3. Run `bash build_mac`
+
+##Pypi
+
+## Cleanup
+
+1. Bump the version numbers in `__init__.py` and `retriever_installer.iss`
+2. In `__init__.py` change `MASTER = False` to `MASTER = True`
