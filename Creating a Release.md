@@ -25,6 +25,8 @@
 
 ##Pypi
 
+1. sudo python setup.py sdist upload
+
 ## Cleanup
 
 1. Bump the version numbers in `__init__.py` and `retriever_installer.iss`
