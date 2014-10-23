@@ -17,7 +17,8 @@
   * Easy
 * Species-level foraging attributes of the world's birds and mammals
   * http://esapubs.org/archive/ecol/E095/178/
-  * Nice macroecology dataset, fairly easy
+  * Nice macroecology dataset
+  * Fairly easy
 * One hundred and six years of population and community dynamics of Sonoran Desert Laboratory perennials
   * http://esapubs.org/archive/ecol/E094/083/
   * Awesome long-term dataset
