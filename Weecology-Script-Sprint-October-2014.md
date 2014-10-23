@@ -9,6 +9,12 @@
 * Host range, host ecology, and distribution of more than 11800 fish parasite species
   * http://esapubs.org/archive/ecol/E094/045/
   * Easy: one table, needs header improvements to be maximally useful
+* Twenty years tree demography in an undisturbed Dipterocarp permanent sample plot at Uppangala, Western Ghats of India
+  * http://esapubs.org/archive/ecol/E092/115/
+  * Easy
+* Antarctic Site Inventory breeding bird survey data, 1994–2013
+  * http://esapubs.org/archive/ecol/E094/243/
+  * Easy
 * Species-level foraging attributes of the world's birds and mammals
   * http://esapubs.org/archive/ecol/E095/178/
   * Nice macroecology dataset, fairly easy
@@ -22,16 +28,40 @@
 * Ten years of abundance data within a spatial population network of the alpine butterfly, Parnassius smintheus
   * http://esapubs.org/archive/ecol/E095/258/
   * Fairly easy
+* Cover, density, and demographics of shortgrass steppe plants mapped 1997–2010 in permanent grazed and ungrazed quadrats
+  * http://esapubs.org/archive/ecol/E094/128/
+  * Fairly easy
+* Fourteen years of mapped, permanent quadrats in a northern mixed prairie
+  * http://esapubs.org/archive/ecol/E092/143/
+  * Fairly easy
 * Long-term monitoring of mammals in the face of biotic and abiotic influences at a semiarid site in north-central Chile
   * http://esapubs.org/archive/ecol/E094/084/
   * Awesome long-term dataset, Portal related dataset
   * Moderate: Multiple tables, some cross-tab structure
+* Local landscape composition and configuration around North American Breeding Bird Survey routes
+  * http://esapubs.org/archive/ecol/E093/215/
+  * Nice complement to BBS
+  * Moderate
 * Plant and small-mammal responses to large-herbivore exclusion in an African savanna: five years of the UHURU experiment
   * http://esapubs.org/archive/ecol/E095/064/
-  * Really valuable looking dataset, but a fair bit of work to get right (lots of tables, some with cross-validation issues)
+  * Really valuable looking dataset
+  * Moderate: lots of tables, some with cross-validation issues
+* Marine microplankton diversity database
+  * http://esapubs.org/archive/ecol/E094/149/
+  * Promising macroecology dataset
+  * Moderate: Table3 is cross-tab w/so many columns it will take some work to script
+* Annual tree growth, mortality, physical condition, and microsite in an old-growth tropical rain forest, 1983–2010
+  * http://esapubs.org/archive/ecol/E093/019/
+  * Awesome long-term dataset
+  * Moderate: lots of cross-tab tables. mostly just time consuming
+* Initial census, woody seedling, seed rain, and stand structure data for the SCBI SIGEO Large Forest Dynamics Plot
+  * http://esapubs.org/archive/ecol/E094/195/
+  * big plot forest data, very valuable
+  * Hard, requires some Python to handle the zip file, lots of tables
 * Long-term stem inventory data from tropical rain forest plots in Australia
   * http://esapubs.org/archive/ecol/E095/209/
-  * Nice long-term stem dataset, hard (requires some use of Python)
+  * Nice long-term stem dataset
+  * Hard (requires some use of Python)
 * Global Wood Density Database
   * http://datadryad.org/resource/doi:10.5061/dryad.234
   * Super valuable dataset
