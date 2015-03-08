@@ -5,7 +5,7 @@
 3. Bring a laptop if you have one. This will let us all work in the same room so that I can answer questions and check scripts more quickly.
 4. Propose datasets to add. Given the short amount of time, relatively simple datasets are probably best. But if there's a really great more complicated dataset that you think it would be worth getting a start on that's good too.
 
-## Proposed Datasets
+## Completed Datasets
 * Host range, host ecology, and distribution of more than 11800 fish parasite species
   * http://esapubs.org/archive/ecol/E094/045/
   * Easy: one table, needs header improvements to be maximally useful
@@ -39,6 +39,9 @@
   * http://esapubs.org/archive/ecol/E094/084/
   * Awesome long-term dataset, Portal related dataset
   * Moderate: Multiple tables, some cross-tab structure
+
+## Available datasets
+
 * Local landscape composition and configuration around North American Breeding Bird Survey routes
   * http://esapubs.org/archive/ecol/E093/215/
   * Nice complement to BBS
