@@ -40,3 +40,7 @@ If you also want to install the dependencies for MySQL and PostgreSQL this can b
 5. `sudo pip install pymysql MySQL-python psycopg2`
 
 `MySQL-python` should be installed in addition to `pymysql` for building the `.app` file since pymysql is not currently working properly in the `.app`. 
+
+## Conda
+
+* This hasn't been tested yet, but `conda` now supports `wxpython` (and all other required modules). See: https://binstar.org/anaconda/wxpython for information on install `wxpython`.
