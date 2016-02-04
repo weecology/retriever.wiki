@@ -5,13 +5,14 @@
     2. Change `MASTER = True` to `MASTER = False`
 3. Run `python version.py` (this will update `version.txt`)
 3. Update the version number in `retriever_installer.iss` (if it hasn't already been bumped)
-4. Commit and push changes
-5. Add and push tag with appropriate version number
+4. Commit changes
+5. Add a tag with appropriate version number, e.g. ,`git tag -a v1.8.0 -m "Version 1.8.0"`
+6  Push the release commit and the tag
 
     ```
-    git tag -a v1.8.0 -m "Version 1.8.0"
-    git push upstream v1.8.0
-    ```
+    git push upstream master
+    git push upstream --tags
+    ````
 
 ##Linux
 1. **Run the tests** (unless you just ran them on the same machine)
