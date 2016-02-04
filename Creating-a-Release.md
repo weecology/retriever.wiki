@@ -3,6 +3,7 @@
 2. In `__init__.py` in master
     1. Update the version number (if it hasn't already been bumped)
     2. Change `MASTER = True` to `MASTER = False`
+3. Run `python version.py` (this will update `version.txt`)
 3. Update the version number in `retriever_installer.iss` (if it hasn't already been bumped)
 4. Commit and push changes
 5. Add and push tag with appropriate version number
