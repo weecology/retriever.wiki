@@ -7,7 +7,7 @@
 3. Update the version number in `retriever_installer.iss` (if it hasn't already been bumped)
 4. Commit changes
 5. Add a tag with appropriate version number, e.g. ,`git tag -a v1.8.0 -m "Version 1.8.0"`
-6  Push the release commit and the tag
+6.  Push the release commit and the tag
 
     ```
     git push upstream master
