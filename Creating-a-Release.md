@@ -30,7 +30,7 @@
 1. **Run the tests**. This helps makes sure that the build environment is properly set up.
 2. Checkout master
 3. Run `bash build_mac`. This creates a folder called "mac" with two files; retriever.app and retriever.zip
-4. Install the retriever for verification. reference http://www.ecodataretriever.org/download.html
+4. Install the retriever for verification. Reference http://www.ecodataretriever.org/download.html
 
 ##Pypi
 
