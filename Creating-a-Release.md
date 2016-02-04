@@ -5,6 +5,10 @@
     2. Change `MASTER = True` to `MASTER = False`
 3. Update the version number in `retriever_installer.iss` (if it hasn't already been bumped)
 4. Commit and push changes
+5. Add and push tag with appropriate version number
+
+    git tag -a v1.8 -m "Version 1.8"
+    git push upstream v1.8
 
 ##Linux
 1. **Run the tests** (unless you just ran them on the same machine)
