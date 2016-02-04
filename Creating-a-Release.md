@@ -8,7 +8,7 @@
 5. Add and push tag with appropriate version number
 
     ```
-    git tag -a v1.8.0 -m "Version 1.8"
+    git tag -a v1.8.0 -m "Version 1.8.0"
     git push upstream v1.8.0
     ```
 
