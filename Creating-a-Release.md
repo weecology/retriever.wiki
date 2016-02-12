@@ -19,8 +19,6 @@
 1. **Run the tests** (unless you just ran them on the same machine)
 2. Checkout master
 3. Run `bash build.sh`
-4. Run `bash make_docs.sh` (this does not currently work)
-5. Commit changes
 
 ##Windows
 1. **Run the tests**. This helps makes sure that the build environment is properly set up.
