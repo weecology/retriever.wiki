@@ -125,3 +125,42 @@ GitHub.
 ### Mentors
 * @henrysenyondo
 * @ethanwhite
+
+## Improve Data Retriever efficiency for out-of-memory scale datasets 
+
+### Rationale
+
+The [Data Retriever](http://data-retriever.org) automates the tasks of finding, downloading, and cleaning up publicly available data, and then stores them in a local database or csv files. It's a package manager for data. This lets data analysts spend less time cleaning up and managing data, and more time analyzing it.
+
+The Data Retriever is designed to work with out-of-memory scale data, but is still slower than desirable when doing do. This project would involve both making the Data Retriever for efficient on large datasets and making querying them from the resulting databases more efficient.
+
+### Approach
+
+This project would extend the Data Retriever using Python to increase the speed while maintaining a low memory footprint, and to allow indexes to be added to the databases for efficient querying.
+
+Specifically this would involve:
+
+* Object oriented programming in Python
+* Using profilers to determine slow or/and memory intensive areas of the codebase
+* Working with relational database management systems
+
+### Involved toolkits or projects
+
+* The [Data Retriever](http://data-retriever.org)
+* [Python profilers](https://docs.python.org/2/library/profile.html)
+* Relational database management systems (RDBMS) including MySQL,
+PostgreSQL, SQLite
+
+### Degree of difficulty and needed skills
+
+* Moderate Difficulty
+* Knowledge of Python
+
+### Involved developer communities
+
+The Data Retriever primarily interacts via issues and pull requests on
+GitHub.
+
+### Mentors
+* @henrysenyondo
+* @ethanwhite
