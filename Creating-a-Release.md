@@ -1,4 +1,4 @@
-##Start
+## Start
 1. **Run the tests**. Seriously, do it now.
 2. In `__init__.py` in master
     1. Update the version number (if it hasn't already been bumped)
@@ -15,23 +15,23 @@
     git push upstream --tags
     ````
 
-##Linux
+## Linux
 1. **Run the tests** (unless you just ran them on the same machine)
 2. Checkout master
 3. Run `bash build.sh`
 
-##Windows
+## Windows
 1. **Run the tests**. This helps makes sure that the build environment is properly set up.
 2. Checkout master
 3. Run `build_win`
 
-##Mac
+## Mac
 1. **Run the tests**. This helps makes sure that the build environment is properly set up.
 2. Checkout master
 3. Run `bash build_mac`. This creates a folder called "mac" with two files; retriever.app and retriever.zip
 4. Install the retriever for verification. Reference http://www.ecodataretriever.org/download.html
 
-##Pypi
+## Pypi
 
 1. sudo python setup.py sdist upload
 
