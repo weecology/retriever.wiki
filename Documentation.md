@@ -1,7 +1,7 @@
-##Script errors
+## Script errors
 Changes in the location and format of datasets by the data providers can prevent the Retriever from properly processing the data. If you encounter an error in a script, please report it by [opening an issue](https://github.com/weecology/retriever/issues/new).
 
-##Required Modules
+## Required Modules
 If you are installing from source you will need a Python 2.x installation with the following modules:
 * setuptools
 * wxPython
@@ -15,10 +15,10 @@ You will also need the following modules to use specific databases:
 To quickly get the required modules installed in Ubuntu use:
 `apt-get install python-mysqldb python-psycopg2 python-pyodbc python-setuptools python-xlrd`
 
-##Development Modules
+## Development Modules
 The following modules are required for rolling releases: mysqldb, psycopg2, pyodbc, py2app (Mac), py2exe (Windows), and stdeb (Ubuntu/Debian).
 
-##Testing
+## Testing
 Follow these instructions to run a complete set of test imports for any branch
 
 1. Clone the branch you want to test
