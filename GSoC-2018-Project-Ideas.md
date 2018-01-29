@@ -4,19 +4,19 @@
 
 ### Rationale
 
-The [Data Retriever](http://data-retriever.org) is a package manager for your data. The data retriever automatically finds, downloads and pre-processes publicly available datasets and it stores these datasets in a ready to analyze state.
-The data retriever stores the clean datasets in any of the supported data storage systems (CSV, XMl,JSON, MySql, Postgres, SQLite and Raw files).
+The [Data Retriever](http://data-retriever.org) is a package manager for your data. The data retriever automatically finds, downloads and pre-processes publicly available datasets and it stores these datasets in a ready-to-analyse state.
+The data retriever stores the clean datasets in any of the supported data storage systems (CSV, XMl,JSON, MySQL, Postgres, SQLite and Raw files).
 
-The Data retriever platform enables scientists to spend less time on data pre-processing, hence reducing the time  used from idea to results.
+The Data Retriever platform enables scientists to spend less time on data pre-processing, hence reducing the time  taken to go from an idea to results.
 
 
 ### Approach
 
-The goal of this project aims at scaling up the support for spacial data on the data retriever platform.
-Currently the data retriever is going through tests on Postgis support.
-Postgis is an extension of Postgres that enables spatial data manipulation.
+The goal of this project aims at scaling up the support for spatial data on the Data Retriever platform.
+Currently, Data Retriever is going through tests on PostGIS support.
+PostGIS is an extension of Postgres that enables spatial data manipulation.
 
-This project would extend the spatial processing to the other RDBMS engines like SQLite and MySql and probably Geojson. These RDBMS engines do have extensions that support spatial data storage.
+This project would extend the spatial processing to the other RDBMS engines like SQLite and MySQL and probably GeoJSON. These RDBMS engines do have extensions that support spatial data storage.
 
 Specifically this would involve:
 
@@ -29,7 +29,7 @@ Specifically this would involve:
 * Python
 * MySQL
 * SQLite (extensions SpatiaLite, Rasterlite)
-* Geojson
+* GeoJSON
 * HDF 
 
 ### Degree of difficulty and needed skills
@@ -109,12 +109,12 @@ either done manually or using one-off scripts.
 
 These changes in the data sources can break the scripts, requiring redoing manual cleaning, and make it difficult to understand the relationship between analyses on different versions of the data. 
 
-The Data Retriever currently solves many of the problems related to getting the data ready for analysis, but it doesn't currently support rerunning analyses using older versions of data and the package management scripts associated with this older versions. This prevents older analyses from being fully reproduced and compared to those based on updated data.
+The Data Retriever currently solves many of the problems related to getting the data ready for analysis, but it doesn't currently support re-running analyses using older versions of data and the package management scripts associated with this older versions. This prevents older analyses from being fully reproduced and compared to those based on updated data.
 
 ### Approach
 
 This project would extend the Data Retriever with a provenance feature using Python.
-This will enable users to automatically store the downloaded versions of a data package(dataset) and running the the Data Retriever on those archived data using the same version of both the Data Retriever and the data package script with which it was originally created.
+This will enable users to automatically store the downloaded versions of a data package(dataset) and running the Data Retriever on those archived data using the same version of both the Data Retriever and the data package script with which it was originally created.
 
 Specifically this would involve:
 
@@ -149,7 +149,7 @@ GitHub.
 
 ### Rationale
 
-The [Data Retriever](http://data-retriever.org) automates the tasks of finding, downloading, and cleaning up publicly available data, and then stores them in a local database or csv files. It's a package manager for data. This lets data analysts spend less time cleaning up and managing data, and more time analyzing it.
+The [Data Retriever](http://data-retriever.org) automates the tasks of finding, downloading, and cleaning up publicly available data, and then stores them in a local database or CSV files. It's a package manager for data. This lets data analysts spend less time cleaning up and managing data, and more time analysing it.
 
 The Data Retriever is designed to work with out-of-memory scale data, but is still slower than desirable when doing do. This project would involve both making the Data Retriever for efficient on large datasets and making querying them from the resulting databases more efficient.
 
