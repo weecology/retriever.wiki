@@ -183,3 +183,49 @@ GitHub.
 ### Mentors
 * @henrysenyondo
 * @ethanwhite
+
+
+# Synchronize R API with Python API and improve usability of R package 
+
+### Rationale
+
+The [Data Retriever](http://data-retriever.org) automates the tasks of finding, downloading, and cleaning up publicly available data, and then stores them in a local database or CSV files. It's a package manager for data. This lets data analysts spend less time cleaning up and managing data, and more time analysing it.
+
+The Data Retriever is written in Python and has an R package that wraps the comman-line interface to allow the retriever to be used directly from R. The R package needs significant improvements to be maximally useful to users and allow users to move as seamlessly as possible between the Python interface and the R interface. 
+
+### Approach
+
+This project would improve several aspects of the user interface and user experience with the R package including:
+
+* Match the R install API to the Python install API while maintaining backward compatibility. Currently the R API uses a single install function instead of the suite of different install function in the Python interface.
+* Expand the R API to include all features of the Python API.
+* Improve detection of the Python package by R and RStudio.
+* Improve passing of Python errors to user.
+* Improve testing.
+
+Specifically this would involve:
+
+* Programming in R
+* Familiarity with basic programming in Python (to allow engaging with the core Python code base)
+* Working with relational database management systems
+
+### Involved toolkits or projects
+
+* The [rdataretriever](https://cran.r-project.org/web/packages/rdataretriever/) package
+* The [Data Retriever](http://data-retriever.org)
+* Relational database management systems (RDBMS) including MySQL,
+PostgreSQL, SQLite
+
+### Degree of difficulty and needed skills
+
+* Moderate Difficulty
+* Knowledge of R
+
+### Involved developer communities
+
+The Data Retriever primarily interacts via issues and pull requests on
+GitHub and through a gitter chat channel.
+
+### Mentors
+* @henrysenyondo
+* @ethanwhite
