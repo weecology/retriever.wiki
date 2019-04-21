@@ -2,7 +2,7 @@
 1. **Run the tests**. Seriously, do it now.
 2. In `__init__.py` in master
     1. Update the version number (if it hasn't already been bumped)
-    2. Change `MASTER = True` to `MASTER = False`
+    2. Change `MASTER = True` to `MASTER = False` (Outdated, not needed)
 3. Run `python version.py` (this will update `version.txt`)
 4. Update the version number in `retriever_installer.iss` (if it hasn't already been bumped)
 5. Update `CHANGES.md` with major updates since last release
@@ -38,4 +38,4 @@
 ## Cleanup
 
 1. Bump the version numbers in `__init__.py` and `retriever_installer.iss`
-2. In `__init__.py` change `MASTER = False` to `MASTER = True`
+2. In `__init__.py` change `MASTER = False` to `MASTER = True`(Outdated, not needed)
