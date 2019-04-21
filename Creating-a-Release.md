@@ -2,11 +2,11 @@
 1. **Run the tests**. Seriously, do it now.
 2. In `__init__.py` in master
     1. Update the version number (if it hasn't already been bumped)
-    2. Change `MASTER = True` to `MASTER = False` (Outdated, not needed)
 3. Run `python version.py` (this will update `version.txt`)
 4. Update the version number in `retriever_installer.iss` (if it hasn't already been bumped)
 5. Update `CHANGES.md` with major updates since last release
 6. Commit changes
+    1. Confirm that you have version updated in `retriever/_version.py`, `retriever_installer.iss`, `setup.py`, `version.txt`
 7. Add a tag with appropriate version number, e.g. ,`git tag -a v1.8.0 -m "Version 1.8.0"`
 8.  Push the release commit and the tag
 
@@ -37,5 +37,4 @@
 
 ## Cleanup
 
-1. Bump the version numbers in `__init__.py` and `retriever_installer.iss`
-2. In `__init__.py` change `MASTER = False` to `MASTER = True`(Outdated, not needed)
+1. Bump the version numbers in `retriever/_version.py`, `retriever_installer.iss`, `setup.py`, `version.txt` and `retriever_installer.iss`
