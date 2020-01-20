@@ -1,6 +1,7 @@
 Please ask questions here. Tag @henrykironde, @ethanwhite
 
-`Preferred names(Henry, Ethan)`, `Preferred_greeting(Hi/Hello/Dear/Thanks/Thank you [First_name])`
+Preferred names `(Henry, Ethan)`,
+Preferred_greeting `(Hi|Hello|Dear|Thanks|Thank you [First_name])`
 
 [![Join the chat at https://gitter.im/weecology/retriever](https://badges.gitter.im/weecology/retriever.svg)](https://gitter.im/weecology/retriever?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
@@ -28,7 +29,7 @@ other forms of raw data. The project will introduce the support for raw data for
 
 ###### Some sources for these raw data forms.
 
-- https://catalog.data.gov/dataset?_organization_limit=0&res_format=JSON&organization=hhs-gov&res_format=XML&_res_format_limit=0
+- [The data.gov sample data](https://catalog.data.gov/dataset?_organization_limit=0&res_format=JSON&organization=hhs-gov&res_format=XML&_res_format_limit=0)
 - https://www.neonscience.org/data-collection
 
 ### Degree of difficulty and needed skills
