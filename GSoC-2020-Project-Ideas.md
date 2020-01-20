@@ -54,4 +54,53 @@ GitHub or through the Gitter channel.
 * @henrysenyondo
 * @ethanwhite
 
- 
+
+# Data Retriever: Improve environment setup and installation on all platforms for all Data Retriever ecosystem services
+
+
+
+### Rationale
+
+The [Data Retriever](http://data-retriever.org) is a core Python platform with both CLI and Python interface support.
+The platform is coupled with the [Retriever-recipes's](https://github.com/weecology/retriever-recipes) repository which stores the data packages.
+Additionally, the platform can be accessed within or while using Julia and R..
+The Julia package called the [Retriever.jl](https://github.com/weecology/Retriever.jl) 
+and the R package called the [Rdataretriever](https://github.com/ropensci/rdataretriever) are both hosted on GitHub.
+
+
+### Approach
+
+The goal of the project is to boost the usability of the Data Retriever platform ecosystem through enabling easy installation. Users should be able to install any of the packages with minimal steps or guidelines.
+
+
+This will include the utilization of the modern DevOps technologies like Continuous Integration or Continuous Deployment pipelines.
+
+
+The project will also take advantage of project environment management like [renv](https://rstudio.github.io/renv/index.html)
+which is a dependency manager
+
+
+### Degree of difficulty and needed skills
+
+* Moderate Difficulty
+* Knowledge of Containerization(continuous development and deployment tools)
+* Knowledge of programing Python
+* Working knowledge of Shell scripting
+
+
+### Usefull skills
+
+* Knowledge of Git, continuous development and deployment tools
+* Knowledge of R and Julia Programming
+* Working knowledge of Python and R package managers like Conda
+
+### Involved developer communities
+
+The team at the Data Retriever primarily interacts via issues and pull requests on
+GitHub or through the Gitter channel.
+[![Join the chat at https://gitter.im/weecology/retriever](https://badges.gitter.im/weecology/retriever.svg)](https://gitter.im/weecology/retriever?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
+
+### Mentors
+* @henrysenyondo
+* @ethanwhite
