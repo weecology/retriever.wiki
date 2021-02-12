@@ -18,7 +18,7 @@ The [Data Retriever](http://data-retriever.org) is a package manager for data. T
 
 ### Approach
 
-The goal of the project is to scale up the data packages available in the Data Retriever. The Data Retriever utilizes the data packaging specification technology to identify data and process the data. The data packages are defined using JSON and the edge cases are defined and built using Python. The Data Retriever public data packages are stored in the [Retriever recipes repository](https://github.com/weecology/retriever-recipes). This project aims to add public data sets as packages to the Data Retriever. Public data is available online under several domains and hosted in various forms. The Data Retriever supports multiple versions of the source data like CSV, XML, JSON, SQLite, Geospatial, and Spatial data. Some of the sources for public data are Kaggle, Google datasets, data.gov, Neon datasets. For this project, we shall identify many of these data sources and create data packages for the data.
+The goal of the project is to scale up the data packages available in the Data Retriever. The Data Retriever utilizes the data packaging specification technology to identify data and process the data. The data packages are defined using JSON and the edge cases are defined and built using Python. The Data Retriever public data packages are stored in the [Retriever recipes repository](https://github.com/weecology/retriever-recipes). This project aims to add public data sets as packages to the Data Retriever. Public data is available online under several domains and hosted in various forms. The Data Retriever supports multiple versions of the source data like CSV, XML, JSON, SQLite, and Geospatial data. Some of the sources for public data are Kaggle, Google datasets, data.gov, and the National Ecological Observatory Network. For this project, we will identify a number of these data sources and create data packages for the data.
  
 
 ###### Some example sources for these raw data forms.
@@ -56,11 +56,11 @@ GitHub or through the Gitter channel.
 ### Rationale
 
 The [Data Retriever](http://data-retriever.org) is a package manager for publicly accessible data. The Data retriever automatically finds, downloads and pre-processes publicly available datasets and it stores these datasets in a ready-to-analyse state.
-Data providers have adopted the use of Login/APIs to access the data. The Data Retriever currently has support for the Kaggle API. Users can securely use the Data Retriever to install datasets hosted by Kaggle.
+A number of data providers require the use of an account with an associated Login or API key to access data programmatically. The Data Retriever currently has support for the Kaggle API allowing users to securely use the Data Retriever to install datasets hosted by Kaggle.
 
 ### Approach
 
-The projects' goal is to generalize the handling of data source platforms that require a Login or use API. The first step is to identify more sources of public data like Kaggle where a Login is required or use an API. The users should be able to keep the required credentials in the home directory. The Data Retriever will automatically identify the required distinct credential files for the data package. The Data retriever creates a login or API request query to the particular server hosting the data. This will enable users to access several data sources with minimum effort.    
+The projects' goal is to generalize the handling of data source platforms that require a Login or use API. The first step is to identify more sources of public data like Kaggle where a Login or API key is required. The users will place the appropriate credentials in a file in their home directory. The Data Retriever will automatically identify the required credential files for each the data package and handle the specific login or API request necessary for the server hosting the data. This will enable users to access several data sources with minimum effort.    
 
 ### Degree of difficulty and needed skills
 
