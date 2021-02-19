@@ -85,3 +85,35 @@ GitHub or through the Gitter channel.
 * @henrysenyondo
 * @ethanwhite
 
+# Data Retriever: Update the retriever-dashboard
+
+### Rationale
+
+The [Retriever dashboard](https://github.com/weecology/retrieverdash) is a Django project that helps to track the changes in the data. The dashboard downloads the data using the [Data Retriever's](http://data-retriever.org) SQLite engine and checks for the differences in the previous version of the data and the current version. The dashboard reports any changes or diff in these two versions and archives the current version
+
+### Approach
+
+The projects' goal is to update and improve the current state of the dashbaord. This includes adding support for spacial datasets. The current version uses the "IGNORE_LIST" for the dataset that are either very huge or are Spatial.
+
+### Degree of difficulty and needed skills
+
+* Easy
+* Knowledge of Python and Django 
+* Knowledge of Object Oriented Programming
+
+### Useful skills
+
+* Knowledge of Git, continuous development and deployment tools
+* Knowledge of R and Julia Programming
+
+
+### Involved developer communities
+
+The team at the Data Retriever primarily interacts via issues and pull requests on
+GitHub or through the Gitter channel.
+[![Join the chat at https://gitter.im/weecology/retriever](https://badges.gitter.im/weecology/retriever.svg)](https://gitter.im/weecology/retriever?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
+
+### Mentors
+* @henrysenyondo
+* @ethanwhite
