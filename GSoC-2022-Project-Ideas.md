@@ -48,8 +48,9 @@ Source Code: https://github.com/weecology/portalcasting
 * @henrysenyondo
 * @ethanwhite
 
-
 ## The NeonVegWrangleR: The NEON vegetation structure (vst) and Airborne Observation Platform Data manager
+#### Rationale
+The National Ecological Observatory Network (NEON) collects and provides long-term, open-access ecological data. The NEON Data API provides access to this data. Users must query the data in an optimal way. The NeonVegWrangleR helps in retrieving a targeted sample of this data.   
 #### Approach
 The NeonVegWrangleR is an R package that handles the integration of NEON vegetation structure (vst) and airborne observation platform (AOP) data. The package communicates with the NEON API to obtain and restructure data based on predefined protocols. This project would involve refactoring the software to meet R packaging release standards. The project would involve improving the existing software through the addition of tests, setting up a CI/CD platform for the software, and documentation.
 
