@@ -18,7 +18,7 @@ DeepForest is an open source Python package for detecting trees (and other organ
 Source Code: https://github.com/weecology/DeepForest
 
 #### Degree of difficulty
-* Intermediate
+* Intermediate, long (350 hours)
 #### Skills:
 
 * Python
@@ -37,7 +37,7 @@ Portalcasting is an open source R package that supports ecological forecasting o
 Source Code: https://github.com/weecology/portalcasting
 
 #### Degree of difficulty
-* Intermediate
+* Intermediate, long (350 hours)
 #### Skills:
 * R
 * Parallel programming for embarrassingly parallel problems (i.e., the simple end of parallel programming)
@@ -57,7 +57,7 @@ The NeonVegWrangler is an R and Python package that handles the integration of N
 Source Code: https://github.com/weecology/neonVegWrangleR
 
 #### Degree of difficulty
-* Intermediate
+* Intermediate, long (350 hours)
 #### Skills:
 * Python and Python package deployment
 * somehow familiar with R programming language
