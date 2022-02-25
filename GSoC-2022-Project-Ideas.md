@@ -25,6 +25,8 @@ Source Code: https://github.com/weecology/DeepForest
 * Deep learning using Pytorch
 * git/GitHub
 
+#### Expected outcomes
+* An improved UI for working with multi-class models and developing models that are pre-trained to provide features that are useful for transfer learning for species classification and alive/dead classification.
 ### Mentors
 * @bw4sz
 * @henrysenyondo
@@ -38,11 +40,14 @@ Source Code: https://github.com/weecology/portalcasting
 
 #### Degree of difficulty
 * Intermediate, long (350 hours)
+
 #### Skills:
 * R
 * Parallel programming for embarrassingly parallel problems (i.e., the simple end of parallel programming)
 * git/GitHub
 
+#### Expected outcomes
+* A parallelized program which will reduce the runtime.
 ### Mentors
 * @juniperlsimonis
 * @henrysenyondo
@@ -58,6 +63,7 @@ Source Code: https://github.com/weecology/neonVegWrangleR
 
 #### Degree of difficulty
 * Intermediate, long (350 hours)
+
 #### Skills:
 * Python and Python package deployment
 * somehow familiar with R programming language
@@ -65,6 +71,8 @@ Source Code: https://github.com/weecology/neonVegWrangleR
 * experience with CI/CD
 * Software testing 
 
+#### Expected outcomes
+* An improved software product that retrieves Neon data in Python 
 ### Mentors
 * @MarconiS
 * @henrysenyondo
