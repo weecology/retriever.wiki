@@ -1,6 +1,6 @@
 **Please ask questions through issues on the respective project's repo.** 
 
-Tags available @henrykironde
+Tags available @henrykironde, @juniperlsimonis, @MarconiS, @bw4sz, @ethanwhite
 
 * Preferred names `(Henry, Juniper, Sergio, Ben, Ethan)`
 * Preferred_greeting `(Hi|Hello|Dear|Thanks|Thank you [First_name])`
