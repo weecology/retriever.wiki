@@ -1,60 +1,13 @@
 **Please ask questions through issues on the respective project's repo.** 
 
-Tags available @henrykironde,...
+Tags available @henrykironde, @juniperlsimonis, @MarconiS, @bw4sz, @ethanwhite
 
-* Preferred names `(Henry, Sergio, Ethan)`
+* Preferred names `(Henry, Juniper, Sergio, Ben, Ethan)`
 * Preferred_greeting `(Hi|Hello|Dear|Thanks|Thank you [First_name])`
 
 [![Join the chat at https://gitter.im/weecology/retriever](https://badges.gitter.im/weecology/retriever.svg)](https://gitter.im/weecology/retriever?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 The [code of conduct](https://retriever.readthedocs.io/en/latest/code_of_conduct.html) should be your first read.
-
-
-## Tree health and mortality from NEON data
-
-### Rationale
-The National Ecological Observatory Network (NEON) collects and provides long-term, open-access ecological data. The NEON Data API provides access to this data. Users must query the data in an optimal way. The NeonVegWrangleR helps in retrieving a targeted sample of this data, clean it and provide researchers in a format ready for ecological analyses.
-
-### Approach
-Monitoring where and why trees die is key to quickly enact conservation of forest ecosystems. Integrating open data from the National Ecological Observatory Network (NEON), it is possible to link ground-truth data from sick/dead trees to airborne remote sensing data (RGB or hyperspectral). This project aims at building a baseline model to detect sick or dead trees either at the pixel or at the individual tree level. Field and imagery data will be extracted using the neonwranglerpy package. Individual tree coordinates are provided for the field data, as stem location. Individual tree crowns can be detected using the DeepForest  package, or any other approach the student finds best suited. The student has full flexibility in choosing the baseline model (perspective deliverable), as long as it fits with the scope of the problem (multi-class classification).
-
-Source Code: [neonwranglerpy](https://github.com/weecology/neonwranglerpy)
-
-#### Degree of difficulty
-* Intermediate, long (350 hours)
-#### Skills:
-* Python and Python package deployment
-* git/GitHub
-* Machine learning 
-* Software testing
-
-#### Expected outcomes
-* A baseline model that integrates NEON field data with airborne remote sensing for classifying pixels (or individual tree objects) that are dead, sick, or healthy  according to the plantStatus classes provided by NEON data.
-
-### Mentors
-* @MarconiS
-* @henrysenyondo
-* @ethanwhite
-
-Portal Project: Standardize portal forecast aritifacts using EFI community conventions.
-
-The portal project utilizes the portal prediction package to create forecasts based on the portal rodent census data. The goal of the project is to standardize portal forecast artifacts using the EFI community conventions for forecast file formats, forecast metadata, and forecast archiving. The EFI community conventions specification is defined in the article https://doi.org/10.32942/osf.io/9dgtq. The Portal Project relies on several packages, including the Portal Data, Portal Predictions, and Portalcasting. 
-
-#### Degree of difficulty
-* Intermediate, long (350 hours)
-
-#### Skills:
-
-* R
-* git/GitHub
-
-#### Expected outcomes
-
-* Formal EFI specified format for forecast output files, forecast metadata, input and forecasted variables.
-
-### Mentors
-* @henrysenyondo
-* @ethanwhite
 
 
 ## Multi-class training and prediction in DeepForest
@@ -75,19 +28,20 @@ Source Code: https://github.com/weecology/DeepForest
 #### Expected outcomes
 * An improved UI for working with multi-class models and developing models that are pre-trained to provide features that are useful for transfer learning for species classification and alive/dead classification.
 ### Mentors
-* b
+* @bw4sz
 * @henrysenyondo
 * @ethanwhite
-
 
 ## High-performance parallel computing for model fitting and prediction in Portalcasting
 #### Approach
 Portalcasting is an open source R package that supports ecological forecasting of biodiversity for a long-term ecological research program that has been studying desert biodiversity for 45 years. The package provides automated data integration and modular models to produce forecasts for a range of ecological outcomes. While the forecasting system makes large numbers of forecasts it currently does this sequentially instead of in parallel. This project would involve the parallelization of the code base to allow for running on multiple cores both on individual machines and HPCs.
 
-Source Code: https://github.com/weecology/portalcasting
+Source Code: https://github.com/weecology/portalPredictions
+
+Associated Code: https://github.com/weecology/portalcasting, https://github.com/weecology/portalr, https://github.com/weecology/PortalData
 
 #### Degree of difficulty
-* Intermediate, short (175 hours)
+* Intermediate, long (350 hours)
 
 #### Skills:
 * R
@@ -97,8 +51,31 @@ Source Code: https://github.com/weecology/portalcasting
 #### Expected outcomes
 * A parallelized program which will reduce the runtime.
 ### Mentors
-* J
+* @juniperlsimonis
 * @henrysenyondo
 * @ethanwhite
 
+## The NeonVegWrangler: The NEON vegetation structure (vst) and Airborne Observation Platform Data manager
+#### Rationale
+The National Ecological Observatory Network (NEON) collects and provides long-term, open-access ecological data. The NEON Data API provides access to this data. Users must query the data in an optimal way. The NeonVegWrangleR helps in retrieving a targeted sample of this data, clean it and provide researchers in a format ready for ecological analyses.   
+#### Approach
+The NeonVegWrangler is an R and Python package that handles the integration of NEON vegetation structure (vst) and airborne observation platform (AOP) data. The package communicates with the NEON API to obtain and restructure data based on predefined protocols. This project would involve converting R functions in Python and refactoring the software to meet Python packaging release standards. The project would involve improving the existing software through the addition of tests, setting up a CI/CD platform for the software, and documentation.
 
+Source Code: https://github.com/weecology/neonVegWrangleR
+
+#### Degree of difficulty
+* Intermediate, long (350 hours)
+
+#### Skills:
+* Python and Python package deployment
+* somehow familiar with R programming language
+* git/GitHub
+* experience with CI/CD
+* Software testing 
+
+#### Expected outcomes
+* An improved software product that retrieves Neon data in Python 
+### Mentors
+* @MarconiS
+* @henrysenyondo
+* @ethanwhite
