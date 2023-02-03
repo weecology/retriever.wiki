@@ -40,6 +40,10 @@ Portal Project: Standardize portal forecast aritifacts using EFI community conve
 
 The portal project utilizes the portal prediction package to create forecasts based on the portal rodent census data. The goal of the project is to standardize portal forecast artifacts using the EFI community conventions for forecast file formats, forecast metadata, and forecast archiving. The EFI community conventions specification is defined in the article https://doi.org/10.32942/osf.io/9dgtq. The Portal Project relies on several packages, including the Portal Data, Portal Predictions, and Portalcasting. 
 
+Source Code: https://github.com/weecology/portalPredictions
+
+Associated Code: https://github.com/weecology/portalcasting, https://github.com/weecology/portalr, https://github.com/weecology/PortalData
+
 #### Degree of difficulty
 * Intermediate, long (350 hours)
 
