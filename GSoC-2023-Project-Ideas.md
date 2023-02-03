@@ -35,3 +35,70 @@ Source Code: [neonwranglerpy](https://github.com/weecology/neonwranglerpy)
 * @MarconiS
 * @henrysenyondo
 * @ethanwhite
+
+Portal Project: Standardize portal forecast aritifacts using EFI community conventions.
+
+The portal project utilizes the portal prediction package to create forecasts based on the portal rodent census data. The goal of the project is to standardize portal forecast artifacts using the EFI community conventions for forecast file formats, forecast metadata, and forecast archiving. The EFI community conventions specification is defined in the article https://doi.org/10.32942/osf.io/9dgtq. The Portal Project relies on several packages, including the Portal Data, Portal Predictions, and Portalcasting. 
+
+#### Degree of difficulty
+* Intermediate, long (350 hours)
+
+#### Skills:
+
+* R
+* git/GitHub
+
+#### Expected outcomes
+
+* Formal EFI specified format for forecast output files, forecast metadata, input and forecasted variables.
+
+### Mentors
+* @henrysenyondo
+* @ethanwhite
+
+
+## Multi-class training and prediction in DeepForest
+
+#### Approach
+DeepForest is an open source Python package for detecting trees (and other organisms) in remote sensing (RGB) imagery from airplanes and drones. The underlying model structure allows for classification as well as detection, allowing DeepForest to be used for identifying trees to species or distinguishing between alive and dead trees, but support for the multi-class aspects of the package need further development. This project would involve a combination of software engineering to improve the UI for working with multi-class models and developing models that are pre-trained to provide features that are useful for transfer learning for species classification and alive/dead classification.
+
+Source Code: https://github.com/weecology/DeepForest
+
+#### Degree of difficulty
+* Intermediate, long (350 hours)
+#### Skills:
+
+* Python
+* Deep learning using Pytorch
+* git/GitHub
+
+#### Expected outcomes
+* An improved UI for working with multi-class models and developing models that are pre-trained to provide features that are useful for transfer learning for species classification and alive/dead classification.
+### Mentors
+* b
+* @henrysenyondo
+* @ethanwhite
+
+
+## High-performance parallel computing for model fitting and prediction in Portalcasting
+#### Approach
+Portalcasting is an open source R package that supports ecological forecasting of biodiversity for a long-term ecological research program that has been studying desert biodiversity for 45 years. The package provides automated data integration and modular models to produce forecasts for a range of ecological outcomes. While the forecasting system makes large numbers of forecasts it currently does this sequentially instead of in parallel. This project would involve the parallelization of the code base to allow for running on multiple cores both on individual machines and HPCs.
+
+Source Code: https://github.com/weecology/portalcasting
+
+#### Degree of difficulty
+* Intermediate, short (175 hours)
+
+#### Skills:
+* R
+* Parallel programming for embarrassingly parallel problems (i.e., the simple end of parallel programming)
+* git/GitHub
+
+#### Expected outcomes
+* A parallelized program which will reduce the runtime.
+### Mentors
+* J
+* @henrysenyondo
+* @ethanwhite
+
+
