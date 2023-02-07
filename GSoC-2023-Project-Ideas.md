@@ -79,7 +79,7 @@ Source Code: https://github.com/weecology/DeepForest
 #### Expected outcomes
 * An improved UI for working with multi-class models and developing models that are pre-trained to provide features that are useful for transfer learning for species classification and alive/dead classification.
 ### Mentors
-* b
+* @bw4sz
 * @henrysenyondo
 * @ethanwhite
 
