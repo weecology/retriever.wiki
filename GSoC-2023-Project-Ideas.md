@@ -13,12 +13,13 @@ The [code of conduct](https://retriever.readthedocs.io/en/latest/code_of_conduct
 ## Tree health and mortality from NEON data
 
 ### Rationale
-The National Ecological Observatory Network (NEON) collects and provides long-term, open-access ecological data. The NEON Data API provides access to this data. Users must query the data in an optimal way. The NeonVegWrangleR helps in retrieving a targeted sample of this data, clean it and provide researchers in a format ready for ecological analyses.
+The National Ecological Observatory Network (NEON) collects and provides long-term, open-access ecological data. The NEON Data API provides access to this data. The neonwranglerpy is an open source package that helps in retrieving this data, clean it and provide researchers in a format ready for ecological analyses. Likewise, DeepForest is an open source software for object detection and classification from airborne and drone imagery. Integrating the two packages would allow for automatically retrieving both field and remote sensing data, turning the data into the format required by deepForest, and allow for training classification models with new data.  
 
 ### Approach
-Monitoring where and why trees die is key to quickly enact conservation of forest ecosystems. Integrating open data from the National Ecological Observatory Network (NEON), it is possible to link ground-truth data from sick/dead trees to airborne remote sensing data (RGB or hyperspectral). This project aims at building a baseline model to detect sick or dead trees either at the pixel or at the individual tree level. Field and imagery data will be extracted using the neonwranglerpy package. Individual tree coordinates are provided for the field data, as stem location. Individual tree crowns can be detected using the DeepForest  package, or any other approach the student finds best suited. The student has full flexibility in choosing the baseline model (perspective deliverable), as long as it fits with the scope of the problem (multi-class classification).
+This project aims at developing new functions to automatically feed NEON field and remote sensing data to the deepForest package, format this data to be readily usable for training multi-class classification in deepForest. Eventually, build a baseline classification of tree health status. In particular it will require improving automated alignment of deepForest boxes to NEON individual tree coordinates, provided as stem location. 
 
-Source Code: [neonwranglerpy](https://github.com/weecology/neonwranglerpy)
+Source Code: [deepForest](https://github.com/weecology/DeepForest)
+Associated Code: [neonwranglerpy](https://github.com/weecology/neonwranglerpy)
 
 #### Degree of difficulty
 * Intermediate, long (350 hours)
@@ -29,7 +30,7 @@ Source Code: [neonwranglerpy](https://github.com/weecology/neonwranglerpy)
 * Software testing
 
 #### Expected outcomes
-* A baseline model that integrates NEON field data with airborne remote sensing for classifying pixels (or individual tree objects) that are dead, sick, or healthy  according to the plantStatus classes provided by NEON data.
+* A set of functions that integrate the neonwranglerpy and the deepForest package by retrieving NEON field and remote sensing data, align field data to tree objects on images, and format the data to be readily usable to train multi-class models from NEON data.
 
 ### Mentors
 * @MarconiS
