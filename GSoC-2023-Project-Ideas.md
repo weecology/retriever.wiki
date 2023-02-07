@@ -36,9 +36,9 @@ Source Code: [neonwranglerpy](https://github.com/weecology/neonwranglerpy)
 * @henrysenyondo
 * @ethanwhite
 
-Portal Project: Standardize portal forecast aritifacts using EFI community conventions.
+## portalcasting: Implement Ecological Forecasting Initiative schema for forecast output and metadata artifacts
 
-The portal project utilizes the portal prediction package to create forecasts based on the portal rodent census data. The goal of the project is to standardize portal forecast artifacts using the EFI community conventions for forecast file formats, forecast metadata, and forecast archiving. The EFI community conventions specification is defined in the article https://doi.org/10.32942/osf.io/9dgtq. The Portal Project relies on several packages, including the Portal Data, Portal Predictions, and Portalcasting. 
+The portalcasting package provides a model development, deployment, and evaluation system for forecasting how ecological systems change through time, with a focus on a widely used long-term study of mammal population and community dynamics, the [Portal Project](https://portal.weecology.org/). The goal of this project is to implement a new output standard for sharing and archiving the forecasting artifacts using the Ecological Forecasting Initiative community conventions for forecast file formats, forecast metadata, and forecast archiving. The EFI community conventions specification is defined in the article https://doi.org/10.32942/osf.io/9dgtq. The project will involve multiple open source code bases and an open data repository. 
 
 Source Code: https://github.com/weecology/portalPredictions
 
