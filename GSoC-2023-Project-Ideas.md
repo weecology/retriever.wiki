@@ -1,8 +1,8 @@
 **Please ask questions through issues on the respective project's repo.** 
 
-Tags available @henrykironde,...
+Tags available @henrykironde, @MarconiS, @bw4sz, @juniperlsimonis, @ethanwhite, 
 
-* Preferred names `(Henry, Sergio, Ethan)`
+* Preferred names `(Henry, Sergio, Ben, Juniper, Ethan)`
 * Preferred_greeting `(Hi|Hello|Dear|Thanks|Thank you [First_name])`
 
 [![Join the chat at https://gitter.im/weecology/retriever](https://badges.gitter.im/weecology/retriever.svg)](https://gitter.im/weecology/retriever?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
@@ -79,8 +79,9 @@ Source Code: https://github.com/weecology/DeepForest
 #### Expected outcomes
 * An improved UI for working with multi-class models and developing models that are pre-trained to provide features that are useful for transfer learning for species classification and alive/dead classification.
 ### Mentors
-* @bw4sz
 * @henrysenyondo
+* @MarconiS
+* @bw4sz
 * @ethanwhite
 
 
@@ -101,8 +102,9 @@ Source Code: https://github.com/weecology/portalcasting
 #### Expected outcomes
 * A parallelized program which will reduce the runtime.
 ### Mentors
-* J
+
 * @henrysenyondo
+* @juniperlsimonis
 * @ethanwhite
 
 
