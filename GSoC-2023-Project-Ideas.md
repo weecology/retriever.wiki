@@ -109,3 +109,29 @@ Source Code: https://github.com/weecology/portalcasting
 * @ethanwhite
 
 
+## Add Support for Apache Arrow
+
+### Rationale
+
+The Data Retriever automates the tasks of finding, downloading, and cleaning up publicly available data and then stores it in a variety of databases and file formats. The Apache Arrow project is an open-source data processing library that enables high-performance analytics for efficient analytic operations on modern CPU and GPU hardware. The project provides in-memory computing, a standardized columnar storage format, and an IPC and RPC framework for data exchange between processes and nodes, respectively.
+
+### Approach
+
+The project aims to extend the capabilities of the Data Retriever by enabling the support of Apache Arrow, a technology that performs in-memory computation on big data and stores the data in Arrow Columnar Format.
+
+Source Code: [Data Retriever](https://github.com/weecology/retriever)
+
+#### Degree of difficulty
+* Intermediate, long (350 hours)
+#### Skills:
+* Python and Python package deployment
+* git/GitHub
+
+#### Expected outcomes
+
+* Addition of Arrow technology to the Data-Retriever by storing the data in Arrow columnar format. improve the fetch function by using in-memory computation or add a fetch utility that can use Apache Array.
+
+### Mentors
+* @henrysenyondo
+* @ethanwhite
+
