@@ -56,7 +56,7 @@ Source Code: https://github.com/weecology/portalcasting
 * Software Development
 
 #### Expected outcomes
-* A parallelized program which will reduce the runtime.
+* An optimized parallel program designed to significantly decrease execution time.
 ### Mentors
 
 * @henrysenyondo
