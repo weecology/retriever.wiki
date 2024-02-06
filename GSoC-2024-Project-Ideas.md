@@ -33,8 +33,7 @@ Associated Code:
 * @henrysenyondo
 * @ethanwhite
 
-
-## Efficient Parallel Computing for Model Fitting and Prediction in Portalcasting R package
+## Optimizing Forecasting: High-Performance Parallel Computing for Model Fitting and Prediction in Portalcasting R package
 
 ### Rationale
 
@@ -50,8 +49,11 @@ Source Code: https://github.com/weecology/portalcasting
 * Intermediate, short (350 hours)
 
 #### Skills:
-* R
-* Parallel programming in R
+
+* R programming
+* Knowledge in designing and implementing parallel algorithms
+* Parallelization frameworks in R, such as 'parallel' or 'future' packages
+* High-Performance Computing (HPC) Knowledge
 * git/GitHub
 * Software Development
 
