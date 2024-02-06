@@ -47,7 +47,7 @@ Portalcasting relies on supporting packages like [PortalData](https://github.com
 Source Code: https://github.com/weecology/portalcasting
 
 #### Degree of difficulty
-* Intermediate, short (175 hours)
+* Intermediate, short (350 hours)
 
 #### Skills:
 * R
@@ -57,6 +57,7 @@ Source Code: https://github.com/weecology/portalcasting
 
 #### Expected outcomes
 * An optimized parallel program designed to significantly decrease execution time.
+
 ### Mentors
 
 * @henrysenyondo
