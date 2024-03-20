@@ -155,7 +155,7 @@ Portalcasting relies on supporting packages like [PortalData](https://github.com
 Source Code: https://github.com/weecology/portalcasting
 
 #### Degree of difficulty
-* Intermediate, short (350 hours)
+* Intermediate, long (350 hours)
 
 #### Skills:
 
