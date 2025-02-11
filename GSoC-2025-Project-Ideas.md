@@ -124,7 +124,7 @@ Develop a BIOCLIP backbone for the CropModel, enabling improved accuracy and eff
 * A BIOCLIP backbone for the CropModel.
 * Documentation on using the BIOCLIP backbone within CropModel.
 
-**Source Code:** [CropModel](https://github.com/YourRepoHere)
+**Source Code:** [CropModel](https://github.com/weecology/DeepForest/blob/main/docs/user_guide/03_cropmodels.rst)
 
 #### Degree of Difficulty:
 * Intermediate, long (350 hours)
