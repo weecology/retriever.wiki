@@ -110,21 +110,26 @@ Implement an active learning module for DeepForest, allowing users to select new
 
 ---
 
-## Proposal 4: Integrating BIOCLIP Backbone into CropModel for Improved Accuracy
+
+## Proposal 4: DeepForest Vision Agent connection with LandingAI
+
+https://github.com/landing-ai/vision-agent?tab=readme-ov-file
 
 ### Rationale:
-Develop a BIOCLIP backbone for the CropModel, enabling improved accuracy and efficiency in crop classification tasks. This project will focus on integrating the BIOCLIP architecture into the CropModel framework.
+
+Text-based queries of images for labeling and organization. 
 
 ### Approach:
-* Integrate the BIOCLIP architecture into the CropModel framework.
-* Evaluate the performance of the BIOCLIP backbone on various crop classification datasets.
-* Develop a user-friendly interface for using the BIOCLIP backbone within CropModel.
+* Create configuration for DeepForest users to register LLM keys
+* Object detection and segmentation workflows
+* Develop a user-friendly interface for selecting new images based on agent responses
+* Evaluate the effectiveness of the active learning module in improving model accuracy.
 
 ### Expected Outcomes:
-* A BIOCLIP backbone for the CropModel.
-* Documentation on using the BIOCLIP backbone within CropModel.
+* An agent-interaction module for DeepForest using VisionAgent.
+* Documentation on using the agent module.
 
-**Source Code:** [CropModel](https://github.com/weecology/DeepForest/blob/main/docs/user_guide/03_cropmodels.rst)
+**Source Code:** [DeepForest](https://github.com/weecology/DeepForest)
 
 #### Degree of Difficulty:
 * Intermediate, long (350 hours)
@@ -132,11 +137,14 @@ Develop a BIOCLIP backbone for the CropModel, enabling improved accuracy and eff
 #### Skills:
 * Deep learning
 * Git/GitHub
-* Crop classification models
+* Active learning
 * Python and Python package deployment
+
 
 ### Mentors:
 * @bw4sz
 * @henrysenyondo
 * @ethanwhite
+
+---
 
