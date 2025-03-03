@@ -75,18 +75,19 @@ Implement an active learning module for DeepForest, allowing users to select new
 
 ---
 
-## Proposal 3: DeepForest Vision Agent connection with LandingAI
+## Proposal 3: The Airborne Wildlife benchmark dataset.
 
 https://github.com/landing-ai/vision-agent?tab=readme-ov-file
 
 ### Rationale:
 
-Text-based queries of images for labeling and organization. 
+There are hundreds of airborne wildlife datasets out there, most are unavailable, in many different formats and organizations and cannot be used for machine learning model training. We have identified hundreds of datasets and will work with partners to collect, standardize and training a general airborne animal detector.
 
 ### Approach:
-* Create configuration for DeepForest users to register LLM keys
-* Object detection and segmentation workflows
-* Develop a user-friendly interface for selecting new images based on agent responses
+* Download and organize datasets from previously identified sources 
+* Clone the MillionTrees repo https://milliontrees.idtrees.org/en/latest/ to create a MillionAnimals benchmark. The organization, evaluation and structure is already well defined. 
+* Develop baseline models for a single general animal detector across taxa and backgrounds for screening of images, much as camera traps has https://github.com/agentmorris/MegaDetector. This work may be in partnership with https://github.com/microsoft/CameraTraps, depending on the readiness and state of the repo.
+* Connect and document both MillionTrees and MillionAnimals with DeepForest for reproducible model training.
 
 ### Expected Outcomes:
 * An agent-interaction module for DeepForest using VisionAgent.
