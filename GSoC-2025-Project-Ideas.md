@@ -42,42 +42,7 @@ Develop a workflow to compute unique image detections from overlapping images us
 
 ---
 
-## Proposal 2: Integrating PyTorch Wildlife Weights into DeepForest for Airborne Imagery Analysis
-
-### Rationale:
-Integrate the pre-trained model weights from PyTorch Wildfire into DeepForest, enabling the use of PyTorch Wildfire's models within the DeepForest framework. This project will focus on developing a robust and efficient interface between the two packages, allowing users to leverage the strengths of both frameworks for airborne imagery analysis.
-
-### Approach:
-* Develop a Python package that allows users to load PyTorch Wildfire model weights into DeepForest.
-* Implement a converter to transform PyTorch Wildfire model weights into DeepForest's model format.
-* Ensure model compatibility and accuracy when using PyTorch Wildfire models within DeepForest.
-* Optimize the integration for performance and usability.
-
-### Expected Outcomes:
-* A Python interface for integrating PyTorch Wildlife model weights with DeepForest.
-* Documentation on using PyTorch Wildlife models within DeepForest, including examples and best practices.
-* A tutorial or example code snippet demonstrating the integration and usage of PyTorch Wildfire models within DeepForest.
-
-**Source Code:** [DeepForest](https://github.com/weecology/DeepForest)
-
-#### Degree of Difficulty:
-* Intermediate, long (350 hours)
-
-#### Skills:
-* Deep learning
-* Git/GitHub
-* PyTorch
-* Model conversion techniques
-* Python and Python package deployment
-
-### Mentors:
-* @bw4sz
-* @henrysenyondo
-* @ethanwhite
-
----
-
-## Proposal 3: Developing an Active Learning Module for DeepForest
+## Proposal 2: Developing an Active Learning Module for DeepForest
 
 ### Rationale:
 Implement an active learning module for DeepForest, allowing users to select new images for model training based on current model scores. This project will focus on integrating the BOEM repository's active learning code into DeepForest, enabling more efficient model training and improved accuracy.
@@ -110,8 +75,7 @@ Implement an active learning module for DeepForest, allowing users to select new
 
 ---
 
-
-## Proposal 4: DeepForest Vision Agent connection with LandingAI
+## Proposal 3: DeepForest Vision Agent connection with LandingAI
 
 https://github.com/landing-ai/vision-agent?tab=readme-ov-file
 
