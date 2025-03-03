@@ -87,7 +87,6 @@ Text-based queries of images for labeling and organization.
 * Create configuration for DeepForest users to register LLM keys
 * Object detection and segmentation workflows
 * Develop a user-friendly interface for selecting new images based on agent responses
-* Evaluate the effectiveness of the active learning module in improving model accuracy.
 
 ### Expected Outcomes:
 * An agent-interaction module for DeepForest using VisionAgent.
