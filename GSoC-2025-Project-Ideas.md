@@ -112,26 +112,29 @@ There are hundreds of airborne wildlife datasets out there, most are unavailable
 
 ---
 
-Proposal 5: Integrating BIOCLIP Backbone into DeepForest's CropModel for Improved Accuracy
+## Proposal 5: Integrating BIOCLIP Backbone into DeepForest's CropModel for Improved Accuracy
+
 https://huggingface.co/imageomics/bioclip
 https://github.com/Imageomics/bioclip/tree/main
 
-Rationale:
+The DeepForest crop model
+Source Code: [CropModel](https://github.com/weecology/DeepForest/blob/main/docs/user_guide/03_cropmodels.rst)
+
+### Rationale:
 Develop a BIOCLIP backbone for the CropModel, enabling improved accuracy and efficiency in crop classification tasks. This project will focus on integrating the BIOCLIP architecture into the CropModel framework.
 
-About Bioclip
+### About Bioclip
 
 BioCLIP is a foundation model for the tree of life, built using CLIP architecture as a vision model for general organismal biology. It is trained on [TreeOfLife-10M](https://huggingface.co/datasets/imageomics/TreeOfLife-10M), our specially-created dataset covering over 450K taxa--the most biologically diverse ML-ready dataset available to date. Through rigorous benchmarking on a diverse set of fine-grained biological classification tasks, BioCLIP consistently outperformed existing baselines by 16% to 17% absolute. Through intrinsic evaluation, we found that BioCLIP learned a hierarchical representation aligned to the tree of life, which demonstrates its potential for robust generalizability.
 
-Approach:
-Integrate the BIOCLIP architecture into the CropModel framework.
-Evaluate the performance of the BIOCLIP backbone on various airbore wildlife classification datasets. Can it be finetuned? What kind of zero-shot performance does it have?
-Develop a user-friendly interface for using the BIOCLIP backbone within CropModel. Combining prompts with images.
+### Approach:
+* Integrate the BIOCLIP architecture into the CropModel framework.
+* Evaluate the performance of the BIOCLIP backbone on various airbore wildlife classification datasets. Can it be finetuned? What kind of zero-shot performance does it have?
+* Develop a user-friendly interface for using the BIOCLIP backbone within CropModel. Combining prompts with images.
 
 Expected Outcomes:
-A BIOCLIP backbone for the CropModel.
-Documentation on using the BIOCLIP backbone within CropModel.
-Source Code: [CropModel](https://github.com/weecology/DeepForest/blob/main/docs/user_guide/03_cropmodels.rst)
+* A BIOCLIP backbone for the CropModel.
+* Documentation on using the BIOCLIP backbone within CropModel.
 
 Degree of Difficulty:
 Intermediate, long (350 hours)
@@ -140,7 +143,9 @@ Deep learning
 Git/GitHub
 Crop classification models
 Python and Python package deployment
-Mentors:
-@bw4sz
-@henrysenyondo
-@ethanwhite
+
+### Mentors:
+* @bw4sz
+* @henrysenyondo
+* @ethanwhite
+
