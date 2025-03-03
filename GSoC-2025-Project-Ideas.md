@@ -42,7 +42,7 @@ Develop a workflow to compute unique image detections from overlapping images us
 
 ---
 
-## Proposal 2: Integrating PyTorch Wildfire Weights into DeepForest for Airborne Imagery Analysis
+## Proposal 2: Integrating PyTorch Wildlife Weights into DeepForest for Airborne Imagery Analysis
 
 ### Rationale:
 Integrate the pre-trained model weights from PyTorch Wildfire into DeepForest, enabling the use of PyTorch Wildfire's models within the DeepForest framework. This project will focus on developing a robust and efficient interface between the two packages, allowing users to leverage the strengths of both frameworks for airborne imagery analysis.
@@ -54,8 +54,8 @@ Integrate the pre-trained model weights from PyTorch Wildfire into DeepForest, e
 * Optimize the integration for performance and usability.
 
 ### Expected Outcomes:
-* A Python interface for integrating PyTorch Wildfire model weights with DeepForest.
-* Documentation on using PyTorch Wildfire models within DeepForest, including examples and best practices.
+* A Python interface for integrating PyTorch Wildlife model weights with DeepForest.
+* Documentation on using PyTorch Wildlife models within DeepForest, including examples and best practices.
 * A tutorial or example code snippet demonstrating the integration and usage of PyTorch Wildfire models within DeepForest.
 
 **Source Code:** [DeepForest](https://github.com/weecology/DeepForest)
