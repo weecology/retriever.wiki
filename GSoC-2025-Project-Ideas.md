@@ -104,13 +104,42 @@ There are hundreds of airborne wildlife datasets out there, most are unavailable
 * Active learning
 * Python and Python package deployment
 
-
 ### Mentors:
 * @bw4sz
 * @henrysenyondo
 * @ethanwhite
 
 ---
+
+## Proposal 4: DeepForest Vision Agent connection with LandingAI
+https://github.com/landing-ai/vision-agent?tab=readme-ov-file
+
+### Rationale:
+Text-based queries of images for labeling and organization.
+
+### Approach:
+* Create configuration for DeepForest users to register LLM keys
+* Object detection and segmentation workflows
+* Develop a user-friendly interface for selecting new images based on agent responses
+* Evaluate the effectiveness of the active learning module in improving model accuracy.
+
+# Expected Outcomes:
+An agent-interaction module for DeepForest using VisionAgent.
+Documentation on using the agent module.
+Source Code: [DeepForest](https://github.com/weecology/DeepForest)
+
+### Degree of Difficulty:
+Intermediate, long (350 hours)
+Skills:
+Deep learning
+Git/GitHub
+Active learning
+Python and Python package deployment
+
+### Mentors:
+* @bw4sz
+* @henrysenyondo
+* @ethanwhite
 
 ## Proposal 5: Integrating BIOCLIP Backbone into DeepForest's CropModel for Improved Accuracy
 
