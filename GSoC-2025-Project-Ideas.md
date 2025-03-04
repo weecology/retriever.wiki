@@ -15,7 +15,7 @@ The [code of conduct](https://deepforest.readthedocs.io/en/latest/development/co
 Develop a workflow to compute unique image detections from overlapping images using either the [weecology/DoubleCounting](https://github.com/weecology/DoubleCounting) repository or the [open-forest-observatory/geograypher](https://github.com/open-forest-observatory/geograypher) repository. This project will focus on implementing an efficient algorithm for removing double counting among overlapping images.
 
 ### Approach:
-* Choose a suitable repository either weecology/DoubleCounting or open-forest-observatory/geographer for implementing the unique image detections workflow.
+* Choose a suitable repository either weecology/DoubleCounting or open-forest-observatory/geograypher for implementing the unique image detections workflow.
 * Develop an efficient algorithm for removing double counting among overlapping images.
 * Evaluate the performance of the workflow on various datasets.
 
@@ -123,23 +123,27 @@ Text-based queries of images for labeling and organization.
 * Develop a user-friendly interface for selecting new images based on agent responses
 * Evaluate the effectiveness of the active learning module in improving model accuracy.
 
-# Expected Outcomes:
+### Expected Outcomes:
 An agent-interaction module for DeepForest using VisionAgent.
 Documentation on using the agent module.
-Source Code: [DeepForest](https://github.com/weecology/DeepForest)
 
-### Degree of Difficulty:
-Intermediate, long (350 hours)
-Skills:
-Deep learning
-Git/GitHub
-Active learning
-Python and Python package deployment
+**Source Code:** [DeepForest](https://github.com/weecology/DeepForest)
+
+#### Degree of Difficulty:
+* Intermediate, long (350 hours)
+
+#### Skills:
+* Deep learning
+* Git/GitHub
+* Active learning
+* Python and Python package deployment
 
 ### Mentors:
 * @bw4sz
 * @henrysenyondo
 * @ethanwhite
+
+---
 
 ## Proposal 5: Integrating BIOCLIP Backbone into DeepForest's CropModel for Improved Accuracy
 
@@ -161,17 +165,18 @@ BioCLIP is a foundation model for the tree of life, built using CLIP architectur
 * Evaluate the performance of the BIOCLIP backbone on various airbore wildlife classification datasets. Can it be finetuned? What kind of zero-shot performance does it have?
 * Develop a user-friendly interface for using the BIOCLIP backbone within CropModel. Combining prompts with images.
 
-Expected Outcomes:
+### Expected Outcomes:
 * A BIOCLIP backbone for the CropModel.
 * Documentation on using the BIOCLIP backbone within CropModel.
 
-Degree of Difficulty:
-Intermediate, long (350 hours)
-Skills:
-Deep learning
-Git/GitHub
-Crop classification models
-Python and Python package deployment
+#### Degree of Difficulty:
+* Intermediate, long (350 hours)
+
+#### Skills:
+* Deep learning
+* Git/GitHub
+* Crop classification models
+* Python and Python package deployment
 
 ### Mentors:
 * @bw4sz
