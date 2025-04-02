@@ -183,3 +183,37 @@ BioCLIP is a foundation model for the tree of life, built using CLIP architectur
 * @henrysenyondo
 * @ethanwhite
 
+## Proposal 6: Creating a multi-sensor airborne benchmark for Tree Species classification using National Ecological Observatory Network.
+
+The aim of this proposal is to generate a novel machine learning benchmark for over 40,000 tree stems, 80 species, and 20 geographic areas across the United States. Airborne data includes RGB orthophotos, LiDAR airborne data, and 369 band hyperspectral sensing. 
+We have hand-annotated tree crowns for each field generated tree stem and aim to wrap these data into challenging train-test splits to increase the accuracy and realism of remote sensing tree identification research. 
+
+### Rationale:
+
+Organizing the data into an easy to use benchmark will allow rapid verification and multi-sensor integration. While NEON data are public, they are not easy to access for machine learning researchers.
+
+### Approach:
+* Organize ground truth stems and airborne tree crown annotations alongside multi-sensor airborne imagery.
+* Create a pull request at torchgeo to add to their dataset storage. https://github.com/microsoft/torchgeo
+* Create a reproducible baseline model to show performance of per sensor and cross sensor performance.
+* Connect these data to the DeepForest repo https://deepforest.readthedocs.io/ using a simple two step process of object detection and classification, as well as a place for a leaderboard and dataset information.
+
+### Expected Outcomes:
+* A completed pull request to torchgeo organizing the data
+* A well organized github repo with a simple baseline model
+* A completed pull request to the DeepForest repo connecting the benchmark to tree detection and CropModel
+
+#### Degree of Difficulty:
+* Intermediate, long (350 hours)
+
+#### Skills:
+* Deep learning
+* Git/GitHub
+* Crop classification models
+* Python and Python package deployment
+
+### Mentors:
+* @bw4sz
+* @henrysenyondo
+* @ethanwhite
+
