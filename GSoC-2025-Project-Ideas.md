@@ -1,8 +1,8 @@
 **Please ask questions through issues on the respective project's repo.** 
 
-Tags available @henrykironde, @bw4sz, @ethanwhite, 
+Tags available @henrykironde, @bw4sz, jveitchmichaelis @ethanwhite, 
 
-* Preferred names `(Henry, Ben, Ethan)`
+* Preferred names `(Henry, Ben, Josh, Ethan)`
 * Preferred_greeting `(Hi|Hello|Dear|Thanks|Thank you [First_name])`
 
 The [code of conduct](https://deepforest.readthedocs.io/en/latest/development/code_of_conduct.html) should be your first read.
@@ -37,6 +37,7 @@ Develop a workflow to compute unique image detections from overlapping images us
 
 ### Mentors:
 * @bw4sz
+* @jveitchmichaelis
 * @henrysenyondo
 * @ethanwhite
 
@@ -70,6 +71,7 @@ Implement an active learning module for DeepForest, allowing users to select new
 
 ### Mentors:
 * @bw4sz
+* @jveitchmichaelis
 * @henrysenyondo
 * @ethanwhite
 
@@ -106,6 +108,7 @@ There are hundreds of airborne wildlife datasets out there, most are unavailable
 
 ### Mentors:
 * @bw4sz
+* @jveitchmichaelis
 * @henrysenyondo
 * @ethanwhite
 
@@ -140,6 +143,7 @@ Documentation on using the agent module.
 
 ### Mentors:
 * @bw4sz
+* @jveitchmichaelis
 * @henrysenyondo
 * @ethanwhite
 
@@ -180,6 +184,7 @@ BioCLIP is a foundation model for the tree of life, built using CLIP architectur
 
 ### Mentors:
 * @bw4sz
+* @jveitchmichaelis
 * @henrysenyondo
 * @ethanwhite
 
@@ -214,6 +219,7 @@ Organizing the data into an easy to use benchmark will allow rapid verification 
 
 ### Mentors:
 * @bw4sz
+* @jveitchmichaelis
 * @henrysenyondo
 * @ethanwhite
 
