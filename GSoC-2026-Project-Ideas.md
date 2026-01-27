@@ -17,6 +17,6 @@ Please read Google’s [Guidance for GSoC Contributors using AI tooling in GSoC 
 
 ## Proposal 1: 
 
-
+Source Code: [DeepForest](https://github.com/weecology/DeepForest)
 
 [AIGUIDE]: https://docs.google.com/document/d/1t9GcIBnNXPNO6klRQvU8pL8-uV6afzLo6JUAM299suA/edit?tab=t.0#heading=h.tgbr0z4x9eg5
