@@ -25,6 +25,10 @@ With the rise of artificial intelligence for ecological monitoring, there is a g
 
 A widespread avian monitoring project was first implemented after the Deepwater Horizon oil spill in 2010. Airborne surveys for animal presence were used across the Gulf of Mexico region. To assess animal response to this environmental disaster, annotators reviewed imagery and counted bird distribution throughout the large image sets. Unfortunately, the counting method overlaid insufficient information to be used for modern machine learning techniques. Using a combination of computer vision, artificial intelligence, and forensic data analysis, we aim to recover the rich data set captured during these surveys. This will act as an example for many projects that seek to harness historical data for modern machine learning approaches. We have screenshots of annotated data locations and numbers of individuals per image, as well as other varied resources that can be used in combination with modern machine learning tools, such as Segment Anything 3, to recover a range of information from these surveys. Additional avenues may be scene captioning and automated habitat description of select image to create additional ecological information from survey scenes.
 
+![alt](https://twi-aviandata.s3.amazonaws.com/avian_monitoring/screenshots/2011/Atchafalaya%20Bay/Skimmer%20Island/17May11Camera1-Card1-0080.jpg)
+
+![alt](https://twi-aviandata.s3.amazonaws.com/avian_monitoring/screenshots/2011/Mississippi%20Sound/Terrapin%20Island/20May11Camera2-Card8-0026.jpg)
+
 ### Expected Outcomes:
  
 * An approach for recovering dotted locations of individual birds from screenshots and original imagery.
