@@ -17,7 +17,9 @@ Please read Google’s [Guidance for GSoC Contributors using AI tooling in GSoC 
 
 ## Proposal 1: Recovering computer vision annotations from historical airborne imagery for biodiversity monitoring.
 
-### Rationale: With the rise of artificial intelligence for ecological monitoring, there is a great need for annotated data on animal presence and distribution. There have been many efforts over time to use airborne data to capture animal location, but many of those efforts predated our current understanding of machine learning-ready data formats. In some unfortunate cases, the image data itself was corrupted during the annotation process. This project seeks to develop ways of recovering data and maximizing annotator effort from historical sources. 
+### Rationale:
+
+With the rise of artificial intelligence for ecological monitoring, there is a great need for annotated data on animal presence and distribution. There have been many efforts over time to use airborne data to capture animal location, but many of those efforts predated our current understanding of machine learning-ready data formats. In some unfortunate cases, the image data itself was corrupted during the annotation process. This project seeks to develop ways of recovering data and maximizing annotator effort from historical sources. 
 
 ### Approach: 
 
