@@ -15,17 +15,19 @@ Please read Google’s [Guidance for GSoC Contributors using AI tooling in GSoC 
 
 ---
 
+## Proposal 1: Recovering computer vision annotations from historical airborne imagery for biodiversity monitoring.
 
-## Proposal 1: 
+### Rationale: With the rise of artificial intelligence for ecological monitoring, there is a great need for annotated data on animal presence and distribution. There have been many efforts over time to use airborne data to capture animal location, but many of those efforts predated our current understanding of machine learning-ready data formats. In some unfortunate cases, the image data itself was corrupted during the annotation process. This project seeks to develop ways of recovering data and maximizing annotator effort from historical sources. 
 
-### Rationale:
-Develop a
+### Approach: 
 
-### Approach:
- 
+A widespread avian monitoring project was first implemented after the Deepwater Horizon oil spill in 2010. Airborne surveys for animal presence were used across the Gulf of Mexico region. To assess animal response to this environmental disaster, annotators reviewed imagery and counted bird distribution throughout the large image sets. Unfortunately, the counting method overlaid insufficient information to be used for modern machine learning techniques. Using a combination of computer vision, artificial intelligence, and forensic data analysis, we aim to recover the rich data set captured during these surveys. This will act as an example for many projects that seek to harness historical data for modern machine learning approaches. We have screenshots of annotated data locations and numbers of individuals per image, as well as other varied resources that can be used in combination with modern machine learning tools, such as Segment Anything 3, to recover a range of information from these surveys. Additional avenues may be scene captioning and automated habitat description of select image to create additional ecological information from survey scenes.
+
 ### Expected Outcomes:
  
-**Source Code:** [DeepForest](https://github.com/weecology/DeepForest)
+* An approach for recovering dotted locations of individual birds from screenshots and original imagery.
+* A dataset of recovered annotations for model training
+* A computer vision model for airborne object detection using the recovered image datasets.
 
 #### Degree of Difficulty:
 * Intermediate, long (350 hours)
@@ -44,10 +46,3 @@ Develop a
 * @ethanwhite
 
 ---
-
-## Proposal 2:
-
-
-Source Code: [DeepForest](https://github.com/weecology/DeepForest)
-
-[AIGUIDE]: https://docs.google.com/document/d/1t9GcIBnNXPNO6klRQvU8pL8-uV6afzLo6JUAM299suA/edit?tab=t.0#heading=h.tgbr0z4x9eg5
