@@ -15,7 +15,38 @@ Please read Google’s [Guidance for GSoC Contributors using AI tooling in GSoC 
 
 ---
 
+
 ## Proposal 1: 
+
+### Rationale:
+Develop a
+
+### Approach:
+ 
+### Expected Outcomes:
+ 
+**Source Code:** [DeepForest](https://github.com/weecology/DeepForest)
+
+#### Degree of Difficulty:
+* Intermediate, long (350 hours)
+
+#### Skills:
+* Deep learning
+* Git/GitHub
+* Machine learning
+* Software testing
+* Python and Python package deployment
+
+### Mentors:
+* @bw4sz
+* @jveitchmichaelis
+* @henrysenyondo
+* @ethanwhite
+
+---
+
+## Proposal 2:
+
 
 Source Code: [DeepForest](https://github.com/weecology/DeepForest)
 
