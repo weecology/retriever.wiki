@@ -34,6 +34,8 @@ A widespread avian monitoring project was first implemented after the Deepwater 
 * An approach for recovering dotted locations of individual birds from screenshots and original imagery.
 * A dataset of recovered annotations for model training
 * A computer vision model for airborne object detection using the recovered image datasets.
+* A pull request into the DeepForest python package so that others may benefit from this work
+* A blog post describing implementation.
 
 #### Degree of Difficulty:
 * Intermediate, long (350 hours)
@@ -68,13 +70,22 @@ Focusing on Oregon, which has 30cm NAIP data, higher resolution that many other 
 https://gis.apfo.usda.gov/arcgis/rest/services/NAIP/USDA_CONUS_PRIME/ImageServer
 
 * Validation dataset of matched airborne polygons and remote sensing data.
+* Train a model to predict the affine shift of the polygon from its original to final location. 
+* Potential weak augmentation strategy by taking aligned polygons, randomly displacing them and then learning re-alignment.
+
+Potential references
+
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12349225/
+https://arxiv.org/html/2602.02154v1
+https://pdfs.semanticscholar.org/c5f2/badcbb1b870d2e0e2792ba52aceacce073a4.pdf
 
 ### Expected Outcomes:
 
 * An improved approach for connecting DeepForest and NAIP image map servers (https://naip-usdaonline.hub.arcgis.com/) 
 * An approach for connecting airborne annotations and NAIP imagery for forest health monitoring.
-* An generated weak dataset for model training on tree health in NAIP imagery using predicted locations
+* An generated weak dataset for model training on tree health in NAIP imagery using predicted locations.
 * An computer vision model for airborne object detection of forest health outbreaks using NAIP imagery.
+* A blog post outlining work and how others may use it for their own applications.
 
 #### Degree of Difficulty:
 * Intermediate, long (350 hours)
