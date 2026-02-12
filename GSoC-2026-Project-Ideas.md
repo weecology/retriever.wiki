@@ -52,3 +52,44 @@ A widespread avian monitoring project was first implemented after the Deepwater 
 * @ethanwhite
 
 ---
+
+---
+
+## Proposal 2: Recovering historical image data using automated ortho-registration and image-matching
+
+### Rationale:
+
+The growth of airborne biodiversity monitoring for forest health allows for monitoring at landscape and statewide scales. To develop predictors of forest health and disease, we need well-annotated data sets that connect the location of pest outbreaks and tree death with remote sensing data. Due to airborne collection limitations, there is often significant spatial and temporal gaps between the collection of the airborne annotations and the remote sensing data. It is therefore difficult to align which pixels in the imagery go with the annotations. Using automated template matching and orthorectification approaches, we can recover historical annotations from a large, long-running forest health project run by the U.S. Forest Service. 
+
+### Approach: 
+
+Focusing on Oregon, which has 30cm NAIP data, higher resolution that many other Western States.
+
+https://gis.apfo.usda.gov/arcgis/rest/services/NAIP/USDA_CONUS_PRIME/ImageServer
+
+* Validation dataset of matched airborne polygons and remote sensing data.
+
+### Expected Outcomes:
+
+* An improved approach for connecting DeepForest and NAIP image map servers (https://naip-usdaonline.hub.arcgis.com/) 
+* An approach for connecting airborne annotations and NAIP imagery for forest health monitoring.
+* An generated weak dataset for model training on tree health in NAIP imagery using predicted locations
+* An computer vision model for airborne object detection of forest health outbreaks using NAIP imagery.
+
+#### Degree of Difficulty:
+* Intermediate, long (350 hours)
+
+#### Skills:
+* Deep learning
+* Git/GitHub
+* Machine learning
+* Software testing
+* Python and Python package deployment
+
+### Mentors:
+* @bw4sz
+* @jveitchmichaelis
+* @henrysenyondo
+* @ethanwhite
+
+---
