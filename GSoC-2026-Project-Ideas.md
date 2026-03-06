@@ -63,6 +63,18 @@ A widespread avian monitoring project was first implemented after the Deepwater 
 
 The growth of airborne biodiversity monitoring for forest health allows for monitoring at landscape and statewide scales. To develop predictors of forest health and disease, we need well-annotated data sets that connect the location of pest outbreaks and tree death with remote sensing data. Due to airborne collection limitations, there is often significant spatial and temporal gaps between the collection of the airborne annotations and the remote sensing data. It is therefore difficult to align which pixels in the imagery go with the annotations. Using automated template matching and orthorectification approaches, we can recover historical annotations from a large, long-running forest health project run by the U.S. Forest Service. 
 
+There are a range of difficulties and geometries.
+
+<img width="491" height="377" alt="image" src="https://github.com/user-attachments/assets/f37728f2-3046-4a72-9c6f-a22d6f1d7544" />
+
+<img width="462" height="308" alt="image" src="https://github.com/user-attachments/assets/42b40a48-924c-4104-8e6d-9d78cce9ada3" />
+
+<img width="367" height="266" alt="image" src="https://github.com/user-attachments/assets/5dff8710-0146-4948-b412-848c2a431af2" />
+
+## Note about AI agents
+
+We have intentionally selected projects that require creativity, thought and problem-solving. This is not the kind of project that a student can drop into Cursor/Claude and get a solution. You are welcome to use AI agents to help build concepts and speed up development, but blindly following them will yield very little success. We are in a new age of agent-based development and we are still learning to use these new tools. The future of Science and Engineering depends on us getting the mix between AI and human efforts right, we take this seriously, and so should anyone who wants to succeed in this area. 
+
 ### Approach: 
 
 Focusing on Oregon, which has 30cm NAIP data, higher resolution that many other Western States.
