@@ -71,10 +71,6 @@ There are a range of difficulties and geometries.
 
 <img width="367" height="266" alt="image" src="https://github.com/user-attachments/assets/5dff8710-0146-4948-b412-848c2a431af2" />
 
-## Note about AI agents
-
-We have intentionally selected projects that require creativity, thought and problem-solving. This is not the kind of project that a student can drop into Cursor/Claude and get a solution. You are welcome to use AI agents to help build concepts and speed up development, but blindly following them will yield very little success. We are in a new age of agent-based development and we are still learning to use these new tools. The future of Science and Engineering depends on us getting the mix between AI and human efforts right, we take this seriously, and so should anyone who wants to succeed in this area. 
-
 ### Approach: 
 
 Focusing on Oregon, which has 30cm NAIP data, higher resolution that many other Western States.
@@ -116,5 +112,10 @@ https://pdfs.semanticscholar.org/c5f2/badcbb1b870d2e0e2792ba52aceacce073a4.pdf
 * @ethanwhite
 
 ---
+
+## Note about AI agents
+
+We have intentionally selected projects that require creativity, thought and problem-solving. This is not the kind of project that a student can drop into Cursor/Claude and get a solution. You are welcome to use AI agents to help build concepts and speed up development, but blindly following them will yield very little success. We are in a new age of agent-based development and we are still learning to use these new tools. The future of Science and Engineering depends on us getting the mix between AI and human efforts right, we take this seriously, and so should anyone who wants to succeed in this area. 
+
 
 [AIGUIDE]: https://docs.google.com/document/d/1t9GcIBnNXPNO6klRQvU8pL8-uV6afzLo6JUAM299suA/edit?tab=t.0#heading=h.tgbr0z4x9eg5
