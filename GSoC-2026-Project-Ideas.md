@@ -104,3 +104,5 @@ https://pdfs.semanticscholar.org/c5f2/badcbb1b870d2e0e2792ba52aceacce073a4.pdf
 * @ethanwhite
 
 ---
+
+[AIGUIDE]: https://docs.google.com/document/d/1t9GcIBnNXPNO6klRQvU8pL8-uV6afzLo6JUAM299suA/edit?tab=t.0#heading=h.tgbr0z4x9eg5
