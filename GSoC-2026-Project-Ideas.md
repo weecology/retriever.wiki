@@ -47,6 +47,8 @@ A widespread avian monitoring project was first implemented after the Deepwater 
 * Software testing
 * Python and Python package deployment
 
+**Source Code:** [DeepForest](https://github.com/weecology/DeepForest)
+
 ### Mentors:
 * @bw4sz
 * @jveitchmichaelis
@@ -104,6 +106,8 @@ https://pdfs.semanticscholar.org/c5f2/badcbb1b870d2e0e2792ba52aceacce073a4.pdf
 * Machine learning
 * Software testing
 * Python and Python package deployment
+
+**Source Code:** [DeepForest](https://github.com/weecology/DeepForest)
 
 ### Mentors:
 * @bw4sz
